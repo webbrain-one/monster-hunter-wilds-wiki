@@ -1,10 +1,12 @@
+
+
 # Monster Hunter Wilds Wiki (Work in progress)
 
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app), designed to serve as a comprehensive wiki for Monster Hunter Wilds.
 
 ## Description
 
-This fanmade project aims to provide a interactive, informative wiki for Monster Hunter Wilds. It includes details on monsters, weapons, armor, maps, and more.
+This fanmade project aims to provide an interactive, informative wiki for Monster Hunter Wilds. It includes details on monsters, weapons, armor, maps, and more.
 
 
 ## Installation
